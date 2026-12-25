@@ -2,7 +2,7 @@
 
 AI Studio turns a plain-language request into a versioned internal tool. The generated interface is validated against a Zod `AppSpec` and rendered from an allowlisted component registry—model output is never executed as code or SQL.
 
-Built by **Ibrahim Ahmed Ibrahim Eissa** · [GitHub](https://github.com/IbrahimAhmed94i) · [LinkedIn](https://www.linkedin.com/in/ibrahim-ahmed-a277a337b)
+ [LinkedIn](https://www.linkedin.com/in/ibrahim-ahmed-a277a337b)
 
 ## What works today
 
